@@ -1,0 +1,9 @@
+{
+  "title": "Phigros Chart",
+  "description": "Server Phigros Sonolus - Phigros Chart",
+  "banner": { "hash": "", "url": "" },
+  "configuration": { "options": [] },
+  "sections": [{ "title": "Phigros Chart", "icon": "sonolus", "itemType": "level", "items": [] }],
+  "buttons": [],
+  "forms": []
+}
