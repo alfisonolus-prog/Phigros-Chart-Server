@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phigros Chart Dashboard</title>
+<style>body{font-family:sans-serif;background:#111;color:#fff;padding:20px;max-width:600px;margin:auto}input{width:100%;padding:12px;margin:8px 0;border-radius:10px;border:0}button{width:100%;padding:14px;background:#8e6ff7;color:#fff;border:0;border-radius:10px;font-size:16px}textarea{width:100%;height:200px;margin-top:10px;border-radius:10px;padding:10px}</style>
+</head><body>
+<h1>🎵 Phigros Chart Dashboard</h1>
+<p>Selamat datang di dasbor Phigros Chart! Di sini kamu bisa nambah lagu baru ke server Sonolus Phigros kamu. Tinggal isi Judul, Artis, Author, Rating, terus upload file MP3, Cover, sama Chart .phi / .json. Nanti dasbor ini bakal bikinin kode JSON-nya, tinggal kamu paste ke sonolus/levels/list, lagunya langsung muncul di Sonolus.</p>
+<p>Engine: Phigros 2.0.0 by LittleYang0531 | Skin: PhiStore</p>
+<label>Username GitHub Kamu</label><input id="user" placeholder="username-kamu">
+<label>Judul Lagu</label><input id="title" placeholder="Judul Lagu">
+<label>Artis</label><input id="artists" placeholder="Nama Artis">
+<label>Author</label><input id="author" placeholder="Nama Kamu">
+<label>Rating (1-16)</label><input id="rating" type="number" value="10">
+<label>Nama File MP3 di folder uploads/</label><input id="bgm" placeholder="lagu.mp3">
+<label>Nama File Cover di folder uploads/</label><input id="cover" placeholder="cover.png">
+<label>Nama File Chart di folder uploads/</label><input id="data" placeholder="chart.json">
+<button onclick="buat()">Buat Kode JSON Lagu</button>
+<textarea id="out" placeholder="Kode JSON-nya bakal muncul di sini, tinggal salin..."></textarea>
+<script>
+function buat(){
+  const u=document.getElementById('user').value||'username-kamu';
+  const base='https://'+u+'.github.io/phigros-chart/uploads/';
+  const j={name:'lagu-'+Date.now(),title:document.getElementById('title').value,artists:document.getElementById('artists').value,author:document.getElementById('author').value,rating:Number(document.getElementById('rating').value),engine:{name:'phigros'},cover:{hash:'',url:base+document.getElementById('cover').value},bgm:{hash:'',url:base+document.getElementById('bgm').value},data:{hash:'',url:base+document.getElementById('data').value}};
+  document.getElementById('out').value=JSON.stringify(j,null,2);
+}
+</script>
+</body></html>
