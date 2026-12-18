@@ -1,0 +1,13 @@
+{
+  "pageCount": 1,
+  "items": [
+    {
+      "name": "phigros",
+      "version": 2,
+      "title": "Phigros",
+      "subtitle": "Sonolus Phigros Engine",
+      "author": "LittleYang0531#84718",
+      "thumbnail": { "hash": "", "url": "https://raw.githubusercontent.com/SonolusHaniwa/sonolus-phigros-engine/main/thumbnail.png" }
+    }
+  ]
+}
