@@ -1,9 +1,28 @@
 {
   "title": "Phigros Chart",
   "description": "Server Phigros Sonolus - Phigros Chart",
-  "banner": { "hash": "", "url": "" },
-  "configuration": { "options": [] },
-  "sections": [{ "title": "Phigros Chart", "icon": "sonolus", "itemType": "level", "items": [] }],
-  "buttons": [],
-  "forms": []
+  "buttons": [
+    { "type": "post" },
+    { "type": "playlist" },
+    { "type": "level" },
+    { "type": "replay" },
+    { "type": "skin" },
+    { "type": "background" },
+    { "type": "effect" },
+    { "type": "particle" },
+    { "type": "engine" },
+    { "type": "configuration" }
+  ],
+  "sections": [
+    {
+      "title": "Phigros Chart",
+      "icon": "sonolus",
+      "itemType": "level",
+      "items": []
+    }
+  ],
+  "configuration": {
+    "options": []
+  }
 }
+
