@@ -1,28 +1,13 @@
 {
-  "title": "Phigros Chart",
-  "description": "Server Phigros Sonolus - Phigros Chart",
+  "title": "Phigros Chart Server",
+  "description": "Server chart Phigros punyaku",
   "buttons": [
-    { "type": "post" },
-    { "type": "playlist" },
     { "type": "level" },
-    { "type": "replay" },
     { "type": "skin" },
     { "type": "background" },
     { "type": "effect" },
     { "type": "particle" },
-    { "type": "engine" },
-    { "type": "configuration" }
+    { "type": "engine" }
   ],
-  "sections": [
-    {
-      "title": "Phigros Chart",
-      "icon": "sonolus",
-      "itemType": "level",
-      "items": []
-    }
-  ],
-  "configuration": {
-    "options": []
-  }
+  "configuration": { "options": [] }
 }
-
