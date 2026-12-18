@@ -1,0 +1,13 @@
+{
+  "title": "Phigros Chart Server",
+  "description": "Server chart Phigros",
+  "buttons": [
+    { "type": "level" },
+    { "type": "engine" },
+    { "type": "skin" },
+    { "type": "background" },
+    { "type": "effect" },
+    { "type": "particle" }
+  ],
+  "configuration": { "options": [] }
+}
