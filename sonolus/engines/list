@@ -1,6 +1,5 @@
 {
-  "pageCount": 1,
-  "items": [{
+  "item": {
     "name": "phigros",
     "title": "Phigros",
     "subtitle": "Sonolus Phigros Engine",
@@ -17,5 +16,7 @@
     "previewData": { "hash": "", "url": "https://raw.githubusercontent.com/SonolusHaniwa/sonolus-phigros-engine/main/previewData" },
     "tutorialData": { "hash": "", "url": "https://raw.githubusercontent.com/SonolusHaniwa/sonolus-phigros-engine/main/tutorialData" },
     "configuration": { "hash": "", "url": "https://raw.githubusercontent.com/SonolusHaniwa/sonolus-phigros-engine/main/configuration" }
-  }]
+  },
+  "description": "A recreation of Phigros engine in Sonolus.",
+  "recommended": []
 }
